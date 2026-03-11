@@ -1,0 +1,30 @@
+.prayer-table {
+    width: 100%;
+    border-collapse: collapse; /* This makes the borders look clean */
+    margin-top: 20px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.prayer-table th {
+    background-color: #2c3e50; /* Dark professional header */
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.prayer-table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    color: #333;
+}
+
+/* This makes every other row slightly grey, making it easier to read */
+.prayer-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Highlights the row when you hover over it */
+.prayer-table tr:hover {
+    background-color: #f1f1f1;
+}
